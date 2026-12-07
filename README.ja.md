@@ -7,9 +7,9 @@ Claude Code のプラン使用量（5時間枠、週次枠、トークン、金�
 非公式のコミュニティツールです。Anthropic とは関係ありません。
 
 <table><tr>
-<td valign="top"><img src="images/theme-system.png" alt="システムのテーマ、英語 UI、すべての欄（サンプルデータ）" width="270"></td>
-<td valign="top"><img src="images/theme-neon.png" alt="Neon テーマ、英語 UI、上限間近の枠、カレンダー、会話とメインとサブのモデル別の内訳（サンプルデータ）" width="270"></td>
-<td valign="top"><img src="images/theme-terracotta.png" alt="Terracotta テーマ、日本語 UI、枠と日ごとのトークンの推移だけ（サンプルデータ）" width="270"></td>
+<td valign="top"><img src="images/screenshot-system.png" alt="システムのテーマ、英語 UI、すべての欄（サンプルデータ）" width="270"></td>
+<td valign="top"><img src="images/screenshot-neon.png" alt="Neon テーマ、英語 UI、上限間近の枠、カレンダー、会話とメインとサブのモデル別の内訳（サンプルデータ）" width="270"></td>
+<td valign="top"><img src="images/screenshot-terracotta.png" alt="Terracotta テーマ、日本語 UI、枠と日ごとのトークンの推移だけ（サンプルデータ）" width="270"></td>
 </tr></table>
 
 ## 機能
