@@ -1,0 +1,10 @@
+.superpowers/
+target/
+node_modules/
+dist/
+src-tauri/gen/
+ui/screenshots/
+.playwright-mcp/
+*.log
+.env*
+docs/

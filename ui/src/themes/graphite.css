@@ -1,0 +1,9 @@
+/* グラファイト。灰色の地に白 */
+[data-theme="graphite"] {
+  --main: #dfe3e8; --sub: #e9ecef;
+  --action: #8ab4f8;
+  --fg: #e9ecef; --muted: #9aa3ad; --bg: #202226; --bg-solid: #202226;
+  --border: color-mix(in srgb, var(--main) 10%, transparent); --rule: color-mix(in srgb, var(--sub) 10%, transparent); --radius: 14px;
+  --ok: #8fd19e; --warn: #ff8a80; --track: color-mix(in srgb, var(--main) 12%, transparent);
+  --bar-track: color-mix(in srgb, var(--fg) 10%, transparent);
+}

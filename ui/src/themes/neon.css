@@ -1,0 +1,14 @@
+/* ネオン。黒寄りの地に、桃色と水色のネオン管のように文字と線を光らせる */
+[data-theme="neon"] {
+  --main: #ff3cac; --sub: #3ae6ff;
+  --action: #3ae6ff;
+  --fg: #fdf2ff; --muted: #b9a3cf; --bg: #0f0b16; --bg-solid: #17111f;
+  --border: color-mix(in srgb, var(--main) 50%, transparent); --rule: color-mix(in srgb, var(--sub) 22%, transparent); --radius: 12px;
+  --ok: var(--sub); --warn: var(--main); --track: color-mix(in srgb, var(--main) 16%, transparent);
+  --bar-track: color-mix(in srgb, var(--fg) 5%, transparent);
+  --level-warn: #fff275; --level-critical: #ff3c6e;
+}
+[data-theme="neon"] .panel { box-shadow: 0 0 14px color-mix(in srgb, var(--main) 35%, transparent), inset 0 0 18px color-mix(in srgb, var(--sub) 6%, transparent); }
+[data-theme="neon"] .title, [data-theme="neon"] .amount.sum { text-shadow: 0 0 6px color-mix(in srgb, var(--main) 85%, transparent); }
+[data-theme="neon"] .eyebrow { color: var(--glow); text-shadow: 0 0 6px color-mix(in srgb, var(--sub) 85%, transparent); }
+[data-theme="neon"] .meter-bar i, [data-theme="neon"] .hist-track i, [data-theme="neon"] .chart .track i { box-shadow: 0 0 6px var(--lvl, var(--bar)); }

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <!-- アプリのアイコンの元絵。焼き土色の地に、生成りの電池（3区切りのうち2つが残る）。
+       ここから `cargo tauri icon` で各サイズの png と ico を作る -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#c8643f"/>
+  <g transform="translate(-4 0)">
+    <rect x="52" y="76" width="140" height="104" rx="20.8" fill="none" stroke="#f7f4ef" stroke-width="16"/>
+    <rect x="202" y="107.2" width="17.6" height="41.6" rx="6.4" fill="#f7f4ef"/>
+    <rect x="72" y="96" width="29.33" height="64" rx="6" fill="#f7f4ef"/>
+    <rect x="109.33" y="96" width="29.33" height="64" rx="6" fill="#f7f4ef"/>
+    <rect x="146.67" y="96" width="29.33" height="64" rx="6" fill="#f7f4ef" fill-opacity="0.38"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+/* テラコッタ。焼き土色の地に橙。題名は明朝、区切りは破線、枠は区切ったブロック */
+[data-theme="terracotta"] {
+  --main: #c8643f; --sub: #c8643f;
+  --action: #8fb3d9;
+  --fg: #f1ebe2; --muted: #a89f93; --bg: #262320; --bg-solid: #2e2a26;
+  --border: #3a352f; --rule: #4a433b; --radius: 12px;
+  --ok: #a8c69f; --warn: #f2a488; --track: #3d3731;
+  --bar-track: transparent;
+}
+[data-theme="terracotta"] .title { font-family: Georgia, "Yu Mincho", serif; font-size: 17px; }
+[data-theme="terracotta"] .panel section, [data-theme="terracotta"] .foot { border-top-style: dashed; }
+[data-theme="terracotta"] .window-head .right { font-family: Georgia, serif; font-size: 20px; font-weight: 400; }
+[data-theme="terracotta"] .meter-seg { display: flex; gap: 2px; margin-top: 6px; }
+[data-theme="terracotta"] .meter-seg i { flex: 1; height: 8px; border-radius: 2px; background: color-mix(in srgb, var(--lvl) 22%, transparent); }
+[data-theme="terracotta"] .meter-seg i.on { background: var(--lvl); }
+[data-theme="terracotta"] .rule { border-top-style: dashed; }

@@ -1,0 +1,14 @@
+/* アメジスト。藍紫の地にラベンダー。桃色と水色は主役にせず、ネオンより淡く光らせる */
+[data-theme="amethyst"] {
+  --main: #b967ff; --sub: #ff71ce;
+  --action: #9fa8ff;
+  --fg: #f5eaff; --muted: #b9a6d9; --bg: #241046; --bg-solid: #2e1559;
+  --border: color-mix(in srgb, var(--main) 45%, transparent); --rule: color-mix(in srgb, var(--sub) 22%, transparent); --radius: 12px;
+  --ok: #05ffa1; --warn: #ffb199; --track: color-mix(in srgb, var(--main) 20%, transparent);
+  --bar-track: color-mix(in srgb, var(--fg) 6%, transparent);
+  --level-warn: #ffc98a; --level-critical: #ff6f61;
+}
+[data-theme="amethyst"] .panel { box-shadow: 0 0 10px color-mix(in srgb, var(--main) 28%, transparent), inset 0 0 14px color-mix(in srgb, var(--sub) 5%, transparent); }
+[data-theme="amethyst"] .title, [data-theme="amethyst"] .amount.sum { text-shadow: 0 0 4px color-mix(in srgb, var(--sub) 60%, transparent); }
+[data-theme="amethyst"] .eyebrow { color: var(--glow); text-shadow: 0 0 4px color-mix(in srgb, var(--sub) 60%, transparent); }
+[data-theme="amethyst"] .meter-bar i, [data-theme="amethyst"] .hist-track i, [data-theme="amethyst"] .chart .track i { box-shadow: 0 0 8px color-mix(in srgb, var(--lvl, var(--bar)) 30%, transparent); }
