@@ -7,9 +7,9 @@ English | [日本語](README.ja.md)
 Unofficial community tool. Not affiliated with Anthropic.
 
 <table><tr>
-    <td valign="top"><img src="images/theme-neon.png" alt="Neon theme, Japanese UI, limits near the cap, calendar, main and sub-agent model breakdown (sample data)" width="270"></td>
-    <td valign="top"><img src="images/theme-terracotta.png" alt="Terracotta theme, English UI (sample data)" width="270"></td>
-    <td valign="top"><img src="images/theme-system.png" alt="System theme (follows Windows, light shown), limits and the daily token trend only (sample data)" width="270"></td>
+<td valign="top"><img src="images/theme-system.png" alt="System theme, English UI, all sections (sample data)" width="270"></td>
+<td valign="top"><img src="images/theme-neon.png" alt="Neon theme, English UI, limits near the cap, calendar, conversations and main and sub-agent model breakdown (sample data)" width="270"></td>
+<td valign="top"><img src="images/theme-terracotta.png" alt="Terracotta theme, Japanese UI, limits and the daily token trend only (sample data)" width="270"></td>
 </tr></table>
 
 ## Features
